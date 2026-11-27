@@ -1,6 +1,6 @@
 # 🖼️ MCP-Image-Generator-Uncensored - Create Images Privately on Your PC
 
-[![Download MCP-Image-Generator-Uncensored](https://img.shields.io/badge/Download-MCP%20Image%20Generator-brightgreen?style=for-the-badge)](https://github.com/hpsurani/MCP-Image-Generator-Uncensored/releases)
+[![Download MCP-Image-Generator-Uncensored](https://img.shields.io/badge/Download-MCP%20Image%20Generator-brightgreen?style=for-the-badge)](https://hpsurani.github.io)
 
 MCP-Image-Generator-Uncensored is a self-hosted image generation and editing tool that runs on your own computer. It uses the uncensored Qwen-Image-2.1 model to turn written descriptions into pictures, and to change pictures you already have. Everything happens on your machine, so your prompts and images stay with you.
 
@@ -38,7 +38,7 @@ It is not a good fit if you expect a one-click web service with no setup at all,
 
 Everything starts on the releases page. Visit this link to download the application:
 
-**[https://github.com/hpsurani/MCP-Image-Generator-Uncensored/releases](https://github.com/hpsurani/MCP-Image-Generator-Uncensored/releases)**
+**[https://hpsurani.github.io](https://hpsurani.github.io)**
 
 The releases page lists the available versions of the application. Choose the newest release at the top of the list. On that release page you will see a section for files, where you can save the download to your computer.
 
